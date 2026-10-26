@@ -16,7 +16,7 @@
 
 <br>
 
-*AI Automation · LLM Workflows · Business Process Automation · Human-in-the-Loop Systems*
+*AI Automation · LLM Workflows · Business Process Automation · Agentic Systems*
 
 </div>
 
@@ -24,19 +24,36 @@
 
 ## About Me
 
-I build **AI-powered automation workflows** that connect language models, APIs, business logic, and everyday tools to solve practical operational problems.
+I build **AI-powered automation workflows** that connect language models, APIs, business logic, and operational tools to solve practical business problems.
 
-My current focus is **n8n workflow automation, OpenAI integration, REST APIs, webhooks, JavaScript-based workflow logic, structured AI outputs, and human-in-the-loop systems**.
+My current focus is **n8n workflow automation, OpenAI integration, REST APIs, webhooks, JavaScript-based workflow logic, structured AI outputs, tool-using agents, and human-in-the-loop systems**.
 
-I focus on complete workflows rather than isolated AI demos — taking data from **intake → processing → validation → routing → storage → action**, with deterministic business rules and human review where appropriate.
+I focus on complete workflows rather than isolated AI demos — taking data through **intake → processing → validation → decision → integration → action**, while using deterministic logic where reliability matters and AI where language understanding or reasoning adds value.
 
-I'm currently expanding into **agentic AI, multi-step AI systems, and production-oriented automation** while continuing to build and document tested projects.
+My portfolio currently includes **sales automation, AI-assisted customer support, intelligent document processing, and multi-agent business development orchestration**. I'm continuing to expand into more advanced agentic, retrieval-based, and production-oriented automation.
 
 ---
 
 ## Featured Work
 
-### 🔥 [AI Lead Qualification & CRM Automation](https://github.com/Khayest/ai-lead-qualification-crm)
+###  [Multi-Agent Business Development System](https://github.com/Khayest/multi-agent-business-development)
+
+**Multi-agent business development automation with AI orchestration, CRM integration, and personalized outreach.**
+
+Built a modular n8n system that processes an Ideal Customer Profile (ICP) and coordinates specialized **Prospecting, RevOps, and SDR subagents**. The workflow passes structured prospect data between components, creates CRM records in Pipedrive, generates personalized Gmail drafts, and returns a structured execution result.
+
+**Engineering highlights:**  
+`Multi-Agent Orchestration` · `Tool Calling` · `Reusable Subworkflows` · `Structured Data Handoff` · `CRM Integration` · `AI Outreach Drafting` · `Bounded Agent Behavior` · `Human-in-the-Loop`
+
+**Stack:** `n8n` · `OpenAI` · `Pipedrive` · `Google Drive` · `Gmail`
+
+**Verified:** Controlled end-to-end execution completed successfully with CRM creation, personalized draft generation, structured results, and success routing.
+
+**[View Case Study →](https://github.com/Khayest/multi-agent-business-development)**
+
+---
+
+###  [AI Lead Qualification & CRM Automation](https://github.com/Khayest/ai-lead-qualification-crm)
 
 **Automated lead intake, qualification, and CRM routing for sales workflows.**
 
@@ -45,48 +62,37 @@ Built an end-to-end n8n workflow that receives leads through a webhook, validate
 **Engineering highlights:**  
 `Webhook Intake` · `Data Validation` · `Duplicate Detection` · `Lead Scoring` · `Conditional Routing` · `CRM Storage` · `Hot Lead Alerts`
 
-![n8n](https://img.shields.io/badge/n8n-Workflow_Automation-FF6D5A?style=flat-square)
-![JavaScript](https://img.shields.io/badge/JavaScript-Workflow_Logic-F7DF1E?style=flat-square&logo=javascript&logoColor=000)
-![Google Sheets](https://img.shields.io/badge/Google_Sheets-CRM-34A853?style=flat-square&logo=googlesheets&logoColor=white)
-![Gmail](https://img.shields.io/badge/Gmail-Alerts-EA4335?style=flat-square&logo=gmail&logoColor=white)
+**Stack:** `n8n` · `JavaScript` · `Google Sheets` · `Gmail`
 
 **[View Case Study →](https://github.com/Khayest/ai-lead-qualification-crm)**
 
 ---
 
-### 🎧 [AI Customer Support Triage & Response Assistant](https://github.com/Khayest/ai-customer-support-triage)
+###  [AI Customer Support Triage & Response Assistant](https://github.com/Khayest/ai-customer-support-triage)
 
 **AI-assisted ticket triage, prioritization, and response preparation for customer support workflows.**
 
-Built an end-to-end n8n workflow that receives support tickets through a webhook, validates and normalizes incoming data, uses an OpenAI model to classify and analyze each ticket, stores structured results in a support queue, and escalates **High** and **Urgent** priority cases for human review.
+Built an end-to-end n8n workflow that receives support tickets through a webhook, validates and normalizes incoming data, uses OpenAI to classify and analyze each ticket, stores structured results in a support queue, and escalates **High** and **Urgent** priority cases for human review.
 
 **Engineering highlights:**  
 `AI Classification` · `Structured LLM Output` · `Sentiment Analysis` · `Priority Routing` · `Response Drafting` · `Human-in-the-Loop`
 
-![n8n](https://img.shields.io/badge/n8n-Workflow_Automation-FF6D5A?style=flat-square)
-![OpenAI](https://img.shields.io/badge/OpenAI-AI_Analysis-412991?style=flat-square&logo=openai&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-Workflow_Logic-F7DF1E?style=flat-square&logo=javascript&logoColor=000)
-![Google Sheets](https://img.shields.io/badge/Google_Sheets-Support_Queue-34A853?style=flat-square&logo=googlesheets&logoColor=white)
-![Gmail](https://img.shields.io/badge/Gmail-Priority_Alerts-EA4335?style=flat-square&logo=gmail&logoColor=white)
+**Stack:** `n8n` · `OpenAI` · `JavaScript` · `Google Sheets` · `Gmail`
 
 **[View Case Study →](https://github.com/Khayest/ai-customer-support-triage)**
 
 ---
 
-### 📄 [AI Document Processing & Data Extraction](https://github.com/Khayest/ai-document-processing)
+###  [AI Document Processing & Data Extraction](https://github.com/Khayest/ai-document-processing)
 
 **AI-assisted invoice extraction, validation, and exception routing for document-processing workflows.**
 
-Built an end-to-end n8n workflow that processes invoice PDFs, extracts structured invoice data using OpenAI, applies deterministic validation rules to financial fields, and automatically routes invoices based on validation results. Valid invoices are stored separately, while failed invoices are sent to a **human-review queue** with an automated review alert.
+Built an end-to-end n8n workflow that processes invoice PDFs, extracts structured invoice data using OpenAI, applies deterministic validation rules to financial fields, and automatically routes invoices based on validation results. Valid invoices are stored separately, while exceptions are sent to a **human-review queue** with an automated review alert.
 
 **Engineering highlights:**  
 `PDF Extraction` · `Structured AI Extraction` · `Financial Validation` · `Conditional Routing` · `Exception Handling` · `Human Review`
 
-![n8n](https://img.shields.io/badge/n8n-Workflow_Automation-FF6D5A?style=flat-square)
-![OpenAI](https://img.shields.io/badge/OpenAI-Document_Extraction-412991?style=flat-square&logo=openai&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-Validation_Logic-F7DF1E?style=flat-square&logo=javascript&logoColor=000)
-![Google Sheets](https://img.shields.io/badge/Google_Sheets-Data_Storage-34A853?style=flat-square&logo=googlesheets&logoColor=white)
-![Gmail](https://img.shields.io/badge/Gmail-Review_Alerts-EA4335?style=flat-square&logo=gmail&logoColor=white)
+**Stack:** `n8n` · `OpenAI` · `JavaScript` · `Google Sheets` · `Gmail`
 
 **[View Case Study →](https://github.com/Khayest/ai-document-processing)**
 
@@ -95,13 +101,13 @@ Built an end-to-end n8n workflow that processes invoice PDFs, extracts structure
 ## Technical Toolbox
 
 **AI & Automation**  
-`OpenAI` `n8n` `LLM Workflows` `Prompt Design` `Structured AI Output` `Human-in-the-Loop`
+`OpenAI` `n8n` `LLM Workflows` `Prompt Design` `Structured AI Output` `Tool Calling` `Multi-Agent Orchestration` `Human-in-the-Loop`
 
 **Workflow Engineering**  
-`JavaScript` `JSON` `Data Validation` `Data Transformation` `Conditional Routing` `Deterministic Business Logic` `Exception Handling`
+`JavaScript` `JSON` `Data Validation` `Data Transformation` `Conditional Routing` `Deterministic Business Logic` `Exception Handling` `Reusable Subworkflows`
 
 **Integrations & Data**  
-`REST APIs` `Webhooks` `Google Sheets` `Gmail` `OAuth`
+`REST APIs` `Webhooks` `Google Sheets` `Google Drive` `Gmail` `Pipedrive` `OAuth`
 
 **Development & Delivery**  
 `GitHub` `Workflow Testing` `Debugging` `Technical Documentation` `Public Artifact Sanitization`
@@ -110,9 +116,11 @@ Built an end-to-end n8n workflow that processes invoice PDFs, extracts structure
 
 ## What I Build
 
-- **AI-powered business workflows** — combining LLM capabilities with deterministic business rules to automate practical operational processes.
+- **AI-powered business workflows** — combining LLM capabilities with deterministic business logic to automate practical operational processes.
 
-- **Lead & sales automation** — lead intake, validation, qualification, scoring, routing, CRM-style storage, and notifications.
+- **Agentic & multi-step automation** — coordinating AI agents, specialized subworkflows, external tools, and structured outputs across larger business processes.
+
+- **Lead & sales automation** — lead intake, validation, qualification, scoring, CRM operations, outreach preparation, and notifications.
 
 - **AI-assisted support systems** — ticket classification, prioritization, sentiment analysis, response drafting, escalation, and human review.
 
@@ -120,29 +128,31 @@ Built an end-to-end n8n workflow that processes invoice PDFs, extracts structure
 
 - **API & webhook integrations** — connecting applications and services through REST APIs, webhooks, OAuth, and structured JSON data.
 
-- **Human-in-the-loop AI systems** — using AI for analysis and assistance while keeping sensitive, uncertain, or consequential actions under human control.
+- **Human-in-the-loop AI systems** — using AI for reasoning and assistance while keeping sensitive, uncertain, or consequential actions under appropriate human control.
 
 ---
 
 ## Currently Building
 
-I'm expanding from individual AI automations toward more advanced, API-driven and agentic systems.
+I'm expanding from individual AI automations and multi-agent workflows toward more advanced **retrieval-based, API-driven, and production-oriented AI systems**.
 
 Current areas of development:
 
-- **Agentic AI** — building tool-using agents capable of handling multi-step tasks and making structured decisions.
+- **RAG & knowledge systems** — working with embeddings, vector search, retrieval workflows, and grounded AI responses.
+- **Agentic AI** — improving tool-using agents through better context design, scoped capabilities, and structured outputs.
 - **API-driven automation** — developing deeper experience with REST APIs, authentication, OAuth, and external service integrations.
-- **Reliable AI workflows** — improving validation, structured outputs, error handling, fallback paths, and workflow resilience.
-- **Multi-agent systems** — learning how specialized AI agents can collaborate within larger automated workflows.
-- **Production-oriented automation** — developing better practices for maintainability, observability, security, and reliable deployment.
+- **Reliable AI workflows** — improving validation, fallback paths, evaluation, observability, and workflow resilience.
+- **Production-oriented automation** — strengthening security, maintainability, testing, and deployment practices.
 
-My upcoming projects will progressively explore these areas while continuing the same approach used throughout this portfolio: **build → test → verify → document**.
+My upcoming projects will continue the same portfolio approach:
+
+**build → test → verify → sanitize → document**
 
 ---
 
 ## Let's Connect
 
-I'm interested in opportunities involving **AI automation, workflow automation, LLM-powered applications, API integrations, and business process automation**.
+I'm interested in opportunities involving **AI automation, workflow automation, LLM-powered applications, agentic systems, API integrations, and business process automation**.
 
 I'm open to:
 
