@@ -1,6 +1,6 @@
 <div align="center">
 
-# Khayest
+# Khayest Aman
 
 ### AI Automation Developer
 
