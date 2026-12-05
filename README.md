@@ -7,11 +7,11 @@
 **Building practical AI-powered workflows that automate real business processes.**
 
 <p align="center">
-  <img src="https://img.shields.io/badge/n8n-Workflow_Automation-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n">
-  <img src="https://img.shields.io/badge/OpenAI-AI_Integration-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI">
-  <img src="https://img.shields.io/badge/JavaScript-Workflow_Logic-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
-  <img src="https://img.shields.io/badge/REST_APIs-Integration-009688?style=for-the-badge" alt="REST APIs">
-  <img src="https://img.shields.io/badge/Webhooks-Event_Driven-2496ED?style=for-the-badge" alt="Webhooks">
+  <a href="#"><img src="https://img.shields.io/badge/n8n-Workflow_Automation-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n"></a>
+  <a href="#"><img src="https://img.shields.io/badge/OpenAI-AI_Integration-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI"></a>
+  <a href="#"><img src="https://img.shields.io/badge/JavaScript-Workflow_Logic-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"></a>
+  <a href="#"><img src="https://img.shields.io/badge/REST_APIs-Integration-009688?style=for-the-badge" alt="REST APIs"></a>
+  <a href="#"><img src="https://img.shields.io/badge/Webhooks-Event_Driven-2496ED?style=for-the-badge" alt="Webhooks"></a>
 </p>
 
 <br>
