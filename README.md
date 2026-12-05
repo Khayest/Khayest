@@ -30,7 +30,7 @@ My current focus is **n8n workflow automation, OpenAI integration, REST APIs, we
 
 I focus on complete workflows rather than isolated AI demos — taking data through **intake → processing → validation → decision → integration → action**, while using deterministic logic where reliability matters and AI where language understanding or reasoning adds value.
 
-My portfolio currently includes **sales automation, AI-assisted customer support, intelligent document processing, and multi-agent business development orchestration**. I'm continuing to expand into more advanced agentic, retrieval-based, and production-oriented automation.
+My portfolio currently includes **sales automation, AI-assisted customer support, intelligent document processing, multi-agent business development orchestration, and retrieval-augmented (RAG) question answering**. I'm continuing to expand into more advanced agentic, retrieval-based, and production-oriented automation.
 
 ---
 
@@ -50,6 +50,23 @@ Built a modular n8n system that processes an Ideal Customer Profile (ICP) and co
 **Verified:** Controlled end-to-end execution completed successfully with CRM creation, personalized draft generation, structured results, and success routing.
 
 **[View Case Study →](https://github.com/Khayest/multi-agent-business-development)**
+
+---
+
+###  [Policy Q&A Assistant: RAG Workflow in n8n](https://github.com/Khayest/northstar-rag-policy-assistant)
+
+**Retrieval-augmented question answering over company policy PDFs, with sourced answers and a safe "not found" response.**
+
+Built a two-workflow n8n system. The first workflow reads policy PDFs, extracts and chunks the text, and embeds each chunk with Gemini. The second embeds a question, retrieves the three most similar chunks by cosine similarity, and asks Gemini to answer **only** from those chunks, naming the policy it used. When the documents don't contain the answer, it says so instead of guessing.
+
+**Engineering highlights:**  
+`RAG` · `Embeddings` · `Vector Search` · `Document Chunking` · `Grounded Answers` · `Source Citation` · `Error Handling`
+
+**Stack:** `n8n` · `Gemini API` · `JavaScript` · `Local JSON Vector Store`
+
+**Tested:** 11 questions (answerable, not covered by the documents, and one instruction-injection attempt) behaved as expected after one fix; full results and limits are in the repository. Portfolio demo built on fictional sample policies, not client work.
+
+**[View Case Study →](https://github.com/Khayest/northstar-rag-policy-assistant)**
 
 ---
 
@@ -101,7 +118,7 @@ Built an end-to-end n8n workflow that processes invoice PDFs, extracts structure
 ## Technical Toolbox
 
 **AI & Automation**  
-`OpenAI` `n8n` `LLM Workflows` `Prompt Design` `Structured AI Output` `Tool Calling` `Multi-Agent Orchestration` `Human-in-the-Loop`
+`OpenAI` `Gemini API` `n8n` `LLM Workflows` `Prompt Design` `Structured AI Output` `Tool Calling` `Multi-Agent Orchestration` `RAG` `Embeddings` `Human-in-the-Loop`
 
 **Workflow Engineering**  
 `JavaScript` `JSON` `Data Validation` `Data Transformation` `Conditional Routing` `Deterministic Business Logic` `Exception Handling` `Reusable Subworkflows`
@@ -138,7 +155,7 @@ I'm expanding from individual AI automations and multi-agent workflows toward mo
 
 Current areas of development:
 
-- **RAG & knowledge systems** — working with embeddings, vector search, retrieval workflows, and grounded AI responses.
+- **RAG & knowledge systems** — built a first RAG demo with embeddings, vector search, and grounded, sourced answers; next step is moving from a local vector file to a vector database such as Supabase (pgvector).
 - **Agentic AI** — improving tool-using agents through better context design, scoped capabilities, and structured outputs.
 - **API-driven automation** — developing deeper experience with REST APIs, authentication, OAuth, and external service integrations.
 - **Reliable AI workflows** — improving validation, fallback paths, evaluation, observability, and workflow resilience.
